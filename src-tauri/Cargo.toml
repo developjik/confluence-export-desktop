@@ -4,7 +4,7 @@ version = "2.0.0"
 description = "Confluence Export Desktop — direct Atlassian API exporter with a modern UI"
 authors = ["developjik"]
 edition = "2021"
-rust-version = "1.82"
+rust-version = "1.94"
 
 [lib]
 name = "confluence_export_desktop_lib"
